@@ -198,5 +198,18 @@
     "createdAt": "2026-08-20T18:16:09.765Z",
     "validUntil": "2027-08-20T18:16:09.765Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-44866095",
+    "stripeSessionId": "cs_live_b1VxDC7XPrvkgelYZaIAVBsw5gf21u7Xq4lWNAjT9Q1R0oeKOATKS9i2Ed-Ascendances-0",
+    "formula": "Ascendances",
+    "options": [],
+    "price": 130,
+    "customerEmail": "sanchez.thibault1@gmail.com",
+    "customerName": "THIBAULT SANCHEZ",
+    "isGift": false,
+    "createdAt": "2026-09-03T18:39:08.425Z",
+    "validUntil": "2027-09-03T18:39:08.425Z",
+    "status": "active"
   }
 ]
