@@ -224,5 +224,20 @@
     "createdAt": "2026-09-03T18:39:10.412Z",
     "validUntil": "2027-09-03T18:39:10.412Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-B6F87244",
+    "stripeSessionId": "cs_live_ag6YqibBvN9hNDHPW7uiHx2knMppUF28haUSFSY4hfPXpcWDdEw28v2I1t-Découverte Ski-0",
+    "formula": "Découverte Ski",
+    "options": [
+      "Pilotage"
+    ],
+    "price": 95,
+    "customerEmail": "laure.medon@outlook.fr",
+    "customerName": "medon",
+    "isGift": true,
+    "createdAt": "2026-12-09T09:47:49.853Z",
+    "validUntil": "2027-12-09T09:47:49.853Z",
+    "status": "active"
   }
 ]
