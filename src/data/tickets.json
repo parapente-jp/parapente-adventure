@@ -239,5 +239,18 @@
     "createdAt": "2026-12-09T09:47:49.853Z",
     "validUntil": "2027-12-09T09:47:49.853Z",
     "status": "active"
+  },
+  {
+    "id": "TKT-0AAD0072",
+    "stripeSessionId": "cs_live_ag8tuGvumb8P8ZDqcnWTDN6SDoqZjxx6II8aKa4hJGjIJR2HQl4sBob6cu-Découverte Ski-0",
+    "formula": "Découverte Ski",
+    "options": [],
+    "price": 85,
+    "customerEmail": "florence@sumatra.fr",
+    "customerName": "Florence Estienne",
+    "isGift": true,
+    "createdAt": "2026-12-19T08:34:06.348Z",
+    "validUntil": "2027-12-19T08:34:06.348Z",
+    "status": "active"
   }
 ]
